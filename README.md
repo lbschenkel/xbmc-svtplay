@@ -1,7 +1,5 @@
 # Kodi SVT Play Addon
 
-[![Python test suite](https://github.com/kodi-svtplay/xbmc-svtplay/actions/workflows/python-package.yml/badge.svg)](https://github.com/kodi-svtplay/xbmc-svtplay/actions/workflows/python-package.yml)
-
 ---
 
 **About this fork:**
