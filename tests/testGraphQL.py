@@ -75,12 +75,12 @@ class TestGraphQLModule(unittest.TestCase):
         """
         This test is using an actual video url.
         """
-        video_url = "/video/36902895/agenda/agenda-6-nov-21-15-1"
-        expected_id = "KZL454V"
+        video_url = "/video/ep55m2o/agenda/vad-hander-2026"
+        expected_id = "8DvvXxn"
         sut = graphql.GraphQL()
-        video_data = sut.getVideoDataForVideoUrl(video_url)
-        self.assertEqual(video_data["svtId"], expected_id)
-        self.assertEqual(video_data["blockedForChildren"], False)
+        video_data = sut.getVideoDataForVideoUrl(video_url) or {}
+        self.assertEqual(video_data.get("svtId"), expected_id)
+        self.assertEqual(video_data.get("blockedForChildren"), False)
 
     def test_get_thumbnail_url(self):
         image_id = "1234"

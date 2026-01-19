@@ -40,6 +40,7 @@ def getInputFromKeyboard(heading):
 def strip_html_tags(string):
     if not string:
         return string
+    string = str(string)
 
     try:
         return re.sub('<[^<]+?>', '', string)
