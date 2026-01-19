@@ -14,7 +14,13 @@ class Playback:
     def play_video(self, video_url, subtitle_url, show_subtitles):
         player = xbmc.Player()
         start_time = time.time()
-        xbmcplugin.setResolvedUrl(self.plugin_handle, True, xbmcgui.ListItem(path=video_url))
+
+        # Use InpuStream.Adaptive:
+        list_item = xbmcgui.ListItem(path=video_url)
+        list_item.setProperty('inputstream', 'inputstream.adaptive')
+        list_item.setContentLookup(False)
+
+        xbmcplugin.setResolvedUrl(self.plugin_handle, True, list_item)
         if subtitle_url:
             while not player.isPlaying() and time.time() - start_time < 10:
                 time.sleep(1.)

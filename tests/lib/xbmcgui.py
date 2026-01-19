@@ -31,3 +31,6 @@ class ListItem:
 
   def getPath(self):
     return self.path
+
+  def setContentLookup(self, lookup):
+    pass
