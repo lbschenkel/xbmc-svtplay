@@ -1,7 +1,8 @@
-<addon id="plugin.video.svtplay" name="SVT Play" provider-name="nilzen" version="5.1.21">
+<addon id="plugin.video.svtplay" name="SVT Play" provider-name="nilzen,lbschenkel" version="5.1.22+lbschenkel.1">
   <requires>
+    <import addon="inputstream.adaptive" />
     <import addon="script.module.requests" version="2.22.0" />
-    <import addon="xbmc.python" version="2.25.0" />
+    <import addon="xbmc.python" version="3.0.0" />
   </requires>
   <extension library="default.py" point="xbmc.python.pluginsource">
     <provides>video</provides>
